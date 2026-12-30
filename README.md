@@ -42,8 +42,8 @@ for the workshop, jump to [The workshop](#the-workshop).
 - Layer controls, an entity details drawer, a telemetry stats banner, and an FPS / level-of-detail
   HUD.
 - Cinematic overlays: CRT, Night Vision, FLIR thermal.
-- Five sources enabled out of the box, and 19 more validated, no-auth source definitions ready to
-  drop in.
+- 114 sources in `sources.d/`: 104 run out of the box with no key, and 10 more switch on once their
+  API key is set in `backend/.env` (see `backend/.env.example`).
 
 ## Quick start
 
