@@ -27,7 +27,8 @@ describe('source layer/display exposure', () => {
       id: 'geological',
       name: 'Earthquakes',
       group: 'Hazards',
-      description: 'USGS, past hour'
+      description: 'USGS, past hour',
+      default_visible: true
     });
     expect(usgs.display).toMatchObject({
       declared: true,

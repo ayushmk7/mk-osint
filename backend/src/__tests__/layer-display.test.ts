@@ -48,7 +48,8 @@ describe('layer / display blocks', () => {
       id: 'earth_quakes',
       name: 'USGS Quakes',
       group: 'Other',
-      description: ''
+      description: '',
+      default_visible: true
     });
     expect(display).toMatchObject({
       declared: false,
